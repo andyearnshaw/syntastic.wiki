@@ -1,3 +1,3 @@
-[[Roadmap]]
-[[ContributorGuidelines]]
-[[ReleaseNotesForVersionThree]]
+* [[Roadmap]]
+* [[ContributorGuidelines]]
+* [[ReleaseNotesForVersionThree]]
