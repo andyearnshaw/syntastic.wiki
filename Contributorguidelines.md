@@ -1,0 +1,1 @@
+Once this has been thrashed out and confirmed, it will become `CONTRIBUTING.markdown` in the project root.
