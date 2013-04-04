@@ -2,3 +2,4 @@
 * [[ContributorGuidelines]]
 * [[ReleaseNotesForVersionThree]]
 * [[SyntaxCheckerDevGuide]]
+* [[SyntaxCheckers]]
