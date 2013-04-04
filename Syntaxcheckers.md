@@ -1,0 +1,1 @@
+If any individual syntax checkers have FAQs or gotchas then add a page off this one to document them.
