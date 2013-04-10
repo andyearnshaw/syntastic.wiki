@@ -1,7 +1,4 @@
-[this is a WIP]
-
-
-So, you want to write a syntax checker? Read this first.
+So you wanna write a syntax checker? Read this page to find out how.
 
 ## Checker directory structure
 Checkers go in `syntax_checkers/<filetype>/<checker_name>.vim`
