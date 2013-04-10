@@ -106,7 +106,27 @@ In the above example, if we had passed in `{ 'filetype': 'java', 'name': 'foobar
 
 ## Helper functions
 
-SyntasticMake
+### `SyntasticMake`
+
+Almost every checker calls this function to actually perform the check. The header comments for the code:
+
+    A wrapper for the :lmake command. Sets up the make environment according to
+    the options given, runs make, resets the environment, returns the location
+    list
+
+    a:options can contain the following keys:
+        'makeprg'
+        'errorformat'
+
+    The corresponding options are set for the duration of the function call. They
+    are set with :let, so dont escape spaces.
+
+    a:options may also contain:
+       'defaults' - a dict containing default values for the returned errors
+       'subtype' - all errors will be assigned the given subtype
+
+The `defaults` option is useful in situations where e.g. the error output doesn't contain a filename or a meaningful message. In this case you could pass in `'defaults': { 'bufnr': bufnr(''), 'text': 'Syntax error' }`. This would cause all items in the returned loclist to have the given `bufnr` and `text` values.
+
+Pass in `'subtype': 'Style'` to cause all location list items to be marked as "Style" errors rather than syntax errors. This is useful for tools like [PHP mess detector](http://phpmd.org/).
 
 syntastic#makeprg#build
-
