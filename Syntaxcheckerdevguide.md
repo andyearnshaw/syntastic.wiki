@@ -132,4 +132,4 @@ Pass in `'subtype': 'Style'` to cause all location list items to be marked as "S
 ### `syntastic#makeprg#build`
 
 Use this function to build a `makeprg`. This function is preferable to manually building the makeprg string as it allows users to override parts of it as they like.
-[See the comments here for details](https://github.com/scrooloose/syntastic/blob/master/autoload/syntastic/makeprg.vim).
+See [the comments here](https://github.com/scrooloose/syntastic/blob/master/autoload/syntastic/makeprg.vim) for parameter details.
