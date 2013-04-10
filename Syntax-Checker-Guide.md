@@ -9,7 +9,6 @@ Checkers go in `syntax_checkers/<filetype>/<checker_name>.vim`
 
 We will use a (slightly simplified) version of the ruby/mri checker as an example:
 
-```
     if exists("g:loaded_syntastic_ruby_mri_checker")
         finish
     endif
@@ -63,7 +62,7 @@ We will use a (slightly simplified) version of the ruby/mri checker as an exampl
     call g:SyntasticRegistry.CreateAndRegisterChecker({
         \ 'filetype': 'ruby',
         \ 'name': 'mri'})
-```
+
 Lets go over the parts of this file in detail.
 
 ### `IsAvailable()` callback
