@@ -84,8 +84,17 @@ The function usually follows the same format for all checkers:
 
 Notice how unexpected/strange parts of the errorformat string are documented on their own. This is good practice for maintenance reasons.
 
-### `GetHighlightRegex(error)` callback
-...
+### `GetHighlightRegex()` callback
+
+Syntastic can highlight the erroneous parts of lines, and this callback is used to determine what those parts are.
+
+For example, in ruby, this is a common warning:
+
+    warning: assigned but unused variable - SomeVariable
+
+The above example would return `\V\<SomeVariable\>` which would cause occurrences of `SomeVariable` to be highlighted on the line in question.
+
+The param that gets passed in is an element from a quickfix list. See `:help getqflist()` for the contents.
 
 ### Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
 ...
@@ -95,5 +104,4 @@ Notice how unexpected/strange parts of the errorformat string are documented on 
 SyntasticMake
 
 syntastic#makeprg#build
-
 
