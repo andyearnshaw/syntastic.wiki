@@ -9,7 +9,7 @@ Checkers go in `syntax_checkers/<filetype>/<checker_name>.vim`
 
 We will use a (slightly simplified) version of the ruby/mri checker as an example:
 
-```viml
+```
     if exists("g:loaded_syntastic_ruby_mri_checker")
         finish
     endif
