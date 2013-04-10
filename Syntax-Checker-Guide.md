@@ -5,7 +5,7 @@ Checkers go in `syntax_checkers/<filetype>/<checker_name>.vim`
 
 `<checker_name>` can be anything but is usually named after the checker exe.
 
-[foo](#checker-anatomy)
+[foo](./syntax-checker-guide#checker-anatomy)
 
 ## Checker anatomy
 
