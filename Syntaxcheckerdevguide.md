@@ -68,18 +68,26 @@ We will use a (slightly simplified) version of the ruby/mri checker as an exampl
 
 Lets go over the parts of this file in detail.
 
-`IsAvailable()`
-This callback is used by the core to determine whether the checker should be used. It should check that the checker exe is installed and that any other environment dependencies are met.
+### `IsAvailable()` callback
+This callback is used by the core to determine whether the checker can be used. It should check that the checker exe is installed and that any other environment dependencies are met.
 
 In the above example, we simply check that the `ruby` executable is present.
 
-`GetLocList()`
-This callback should perform the syntax check and return the results in the form of a vim quickfix list. See `:help getqflist()` for the format.
+### `GetLocList()` callback
+This callback should perform the syntax check and return the results in the form of a quickfix list. See `:help getqflist()` for details of the format.
 
-`GetHighlightRegex(error)`
+The function usually follows the same format for all checkers:
+
+* Build a `makeprg` (the program that performs the syntax check).
+* Build an `errorformat` string (the string that tells syntastic how to parse the output from the checker program.
+* Call `SyntasticMake()` with both of the above.
+
+Notice how unexpected/strange parts of the errorformat string are documented on their own. This is good practice for maintenance reasons.
+
+### `GetHighlightRegex(error)` callback
 ...
 
-`call g:SyntasticRegistry.CreateAndRegisterChecker({'filetype': 'foo', 'name': 'bar'})`
+### Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
 ...
 
 ## Helper functions
