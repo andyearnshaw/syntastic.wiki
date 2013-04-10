@@ -129,4 +129,7 @@ The `defaults` option is useful in situations where e.g. the error output doesn'
 
 Pass in `'subtype': 'Style'` to cause all location list items to be marked as "Style" errors rather than syntax errors. This is useful for tools like [PHP mess detector](http://phpmd.org/).
 
-syntastic#makeprg#build
+### `syntastic#makeprg#build`
+
+Use this function to build a `makeprg`. This function is preferable to manually building the makeprg string as it allows users to override parts of it as they like.
+[See the comments here for details](https://github.com/scrooloose/syntastic/blob/master/autoload/syntastic/makeprg.vim).
