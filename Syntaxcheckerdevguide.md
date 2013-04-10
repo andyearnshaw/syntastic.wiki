@@ -88,6 +88,8 @@ Notice how unexpected/strange parts of the errorformat string are documented on 
 
 Syntastic can highlight the erroneous parts of lines, and this callback is used to determine what those parts are.
 
+This callback is optional.
+
 For example, in ruby, this is a common warning:
 
     warning: assigned but unused variable - SomeVariable
@@ -97,7 +99,10 @@ The above example would return `\V\<SomeVariable\>` which would cause occurrence
 The param that gets passed in is an element from a quickfix list. See `:help getqflist()` for the contents.
 
 ### Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
-...
+
+Every checker needs to call this function to tell syntastic that it exists. The params that are passed in will determine the filetype the checker is used for, and the names of the functions that syntastic looks for.
+
+In the above example, if we had passed in `{ 'filetype': 'java', 'name': 'foobar' }` then syntastic would use the checker for java files, and would look for functions named `SyntaxCheckers_java_foobar_IsAvailable` etc.
 
 ## Helper functions
 
