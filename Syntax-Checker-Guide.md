@@ -5,6 +5,8 @@ Checkers go in `syntax_checkers/<filetype>/<checker_name>.vim`
 
 `<checker_name>` can be anything but is usually named after the checker exe.
 
+[foo](#checker-anatomy)
+
 ## Checker anatomy
 
 We will use a (slightly simplified) version of the ruby/mri checker as an example:
