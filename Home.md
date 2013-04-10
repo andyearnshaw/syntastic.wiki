@@ -1,4 +1,4 @@
 * [[Roadmap]]
 * [[ReleaseNotesForVersionThree]]
-* [[SyntaxCheckerDevGuide]]
+* [[Syntax Checker Guide]]
 * [[SyntaxCheckers]]
