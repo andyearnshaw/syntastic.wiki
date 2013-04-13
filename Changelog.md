@@ -1,5 +1,8 @@
 ## Development version
-...
+* Added simple debug messsage system `:let g:syntastic_debug=1` to active
+* Added `:SyntasticInfo` command
+
+
 
 ## 3.0.0
 
