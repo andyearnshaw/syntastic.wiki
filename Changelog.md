@@ -1,3 +1,6 @@
+## Development version
+...
+
 ## 3.0.0
 
 There have been almost 570 commits since version 2.3.0 so the changes are simply too many to list individually. Some hightlights:
