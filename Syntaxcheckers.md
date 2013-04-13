@@ -1,1 +1,1 @@
-[[Puppet]]
+[foo](foo/bar/baz)[[Puppet]]
