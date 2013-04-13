@@ -1,1 +1,1 @@
-[[Puppet]]
+[Puppet](wiki/checkers/puppet)
