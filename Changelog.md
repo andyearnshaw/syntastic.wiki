@@ -2,7 +2,8 @@
 * Added simple debug messsage system `:let g:syntastic_debug=1` to active
 * Added `:SyntasticInfo` command
 
-
+Checkers:
+* Added `go vet` for google go (@kisielk)
 
 ## 3.0.0
 
