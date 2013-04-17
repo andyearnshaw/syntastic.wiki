@@ -7,6 +7,5 @@ speed up validation.  You can create a catalog file with:
     xmlcatalog --create --add rewriteURI http://www.gentoo.org/dtd/ \
         ${PORTDIR:-/usr/portage}/metadata/dtd/ /etc/xml/gentoo
 
-See xmlcatalog(1) and http://www.xmlsoft.org/catalog.html for more
-information.
+See [xmlcatalog](http://www.xmlsoft.org/catalog.html) for more information.
 

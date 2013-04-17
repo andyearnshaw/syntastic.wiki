@@ -1,5 +1,5 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 For details about PrettyCSS see:
-* http://fidian.github.io/PrettyCSS/
-* https://github.com/fidian/PrettyCSS/
+* [PrettyCSS Demo](http://fidian.github.io/PrettyCSS/)
+* [GitHub project](https://github.com/fidian/PrettyCSS/)
