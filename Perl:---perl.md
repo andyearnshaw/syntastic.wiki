@@ -5,7 +5,7 @@ Maintainers:
 
 In order to add some custom lib directories that should be added to the
 perl command line you can add those to the global variable
-`g:syntastic_perl_lib_path`.
+`g:syntastic_perl_lib_path`:
 
     let g:syntastic_perl_lib_path = './lib'
 
