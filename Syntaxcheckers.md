@@ -176,6 +176,7 @@ reStructuredText:
 Ruby:
 -----
 * [[jruby|Ruby:---jruby]]
+* [[macruby|Ruby:---macruby]]
 * [[mri|Ruby:---mri]]
 
 Rust:
@@ -198,6 +199,10 @@ Sh:
 ---
 * [[checkbashisms|Sh:---checkbashisms]]
 * [[sh|Sh:---sh]]
+
+Slim:
+-----
+* [[slimrb|Slim:---slimrb]]
 
 Tcl:
 ----
