@@ -1,4 +1,4 @@
 * [[Roadmap]]
 * [[Changelog]]
 * [[Syntax Checker Guide]]
-* [[SyntaxCheckers]]
+* [[Syntax Checkers|SyntaxCheckers]]
