@@ -77,8 +77,8 @@ Gentoo Metadata:
 
 Go:
 ---
-* [[gofmt|Go:---gofmt]]
 * [[go|Go:---go]]
+* [[gofmt|Go:---gofmt]]
 * [[govet|Go:---govet]]
 
 Haml:
