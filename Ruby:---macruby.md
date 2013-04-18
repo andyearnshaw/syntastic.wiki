@@ -1,1 +1,1 @@
-For details about macruby see: http://macruby.org/
+For details about macruby see [the project's page](http://macruby.org/)
