@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-For details about validator see [validator.nu](http://about.validator.nu/)
+For details about validator see [the project's page](http://about.validator.nu/).
 
 Checker options:
 ----------------
