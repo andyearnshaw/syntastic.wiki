@@ -110,8 +110,8 @@ JavaScript:
 * [[closurecompiler|JavaScript:---closurecompiler]]
 * [[gjslint|JavaScript:---gjslint]]
 * [[jshint|JavaScript:---jshint]]
-* [[jslint|JavaScript:---jslint]]
 * [[jsl|JavaScript:---jsl]]
+* [[jslint|JavaScript:---jslint]]
 
 JSON:
 -----
