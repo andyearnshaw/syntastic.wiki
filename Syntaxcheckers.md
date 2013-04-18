@@ -1,1 +1,3 @@
-[[Puppet]]
+Puppet
+------
+* [[puppetlint|Puppet:---puppetlint.md]]
