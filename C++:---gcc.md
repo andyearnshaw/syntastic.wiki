@@ -1,4 +1,4 @@
-Maintainer:  Gregor Uhlenheuer <kongo2002gmail.com>
+Maintainer:  Gregor Uhlenheuer <kongo2002@gmail.com>
 
 In order to also check header files add this to your .vimrc:
 
