@@ -10,7 +10,7 @@ libraries like gtk and glib add this line to your .vimrc:
 
     let g:syntastic_objc_no_include_search = 1
 
-To disable the include of the default include dirs (such as /usr/include)
+To disable the include of the default include dirs (such as `/usr/include`)
 add this line to your .vimrc:
 
     let g:syntastic_objc_no_default_include_dirs = 1
