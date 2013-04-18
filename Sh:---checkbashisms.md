@@ -1,3 +1,2 @@
-Note: `checkbashisms.pl` can be downloaded from the [devscript Debian
-archive](http://debian.inode.at/debian/pool/main/d/devscripts/) as part
-of the `devscripts` package.
+__checkbashisms__ is part of the __devscripts__ package.  It can be
+obtained from the [Debian source archive](http://debian.inode.at/debian/pool/main/d/devscripts/).
