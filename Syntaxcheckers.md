@@ -1,258 +1,201 @@
-Ada:
-----
+## Ada:
 * [[gcc|Ada:---gcc]]
 
-AppleScript:
-------------
+## AppleScript:
 * [[osacompile|AppleScript:---osacompile]]
 
-C:
---
+## C:
 * [[checkpatch|C:---checkpatch]]
 * [[gcc|C:---gcc]]
 * [[make|C:---make]]
 * [[sparse|C:---sparse]]
 * [[ycm|C:---ycm]]
 
-C++:
-----
+## C++:
 * [[cpplint|C++:---cpplint]]
 * [[gcc|C++:---gcc]]
 * [[ycm|C++:---ycm]]
 
-CoffeeScript:
--------------
+## CoffeeScript:
 * [[coffee|CoffeeScript:---coffee]]
 * [[coffeelint|CoffeeScript:---coffeelint]]
 
-Coq:
-----
+## Coq:
 * [[coqtop|Coq:---coqtop]]
 
-CSS:
-----
+## CSS:
 * [[csslint|CSS:---csslint]]
 * [[phpcs|CSS:---phpcs]]
 * [[prettycss|CSS:---prettycss]]
 
-Cucumber:
----------
+## Cucumber:
 * [[cucumber|Cucumber:---cucumber]]
 
-CUDA:
------
+## CUDA:
 * [[nvcc|CUDA:---nvcc]]
 
-D:
---
+## D:
 * [[dmd|D:---dmd]]
 
-Dart:
------
+## Dart:
 * [[dart_analyzer|Dart:---dart_analyzer]]
 
-DocBook:
---------
+## DocBook:
 * [[xmllint|DocBook:---xmllint]]
 
-Elixir:
--------
+## Elixir:
 * [[elixir|Elixir:---elixir]]
 
-Erlang:
--------
+## Erlang:
 * [[erlang|Erlang:---erlang]]
 
-eRuby:
-------
+## eRuby:
 * [[ruby|eRuby:---ruby]]
 
-Fortran:
---------
+## Fortran:
 * [[gfortran|Fortran:---gfortran]]
 
-Gentoo Metadata:
-----------------
+## Gentoo Metadata:
 * [[xmllint|Gentoo---Metadata:---xmllint]]
 
-Go:
----
+## Go:
 * [[go|Go:---go]]
 * [[gofmt|Go:---gofmt]]
 * [[govet|Go:---govet]]
 
-Haml:
------
+## Haml:
 * [[haml|Haml:---haml]]
 
-Haskell:
---------
+## Haskell:
 * [[ghc-mod|Haskell:---ghc-mod]]
 * [[hdevtools|Haskell:---hdevtools]]
 
-Haxe:
------
+## Haxe:
 * [[haxe|Haxe:---haxe]]
 
-HTML:
------
+## HTML:
 * [[tidy|HTML:---tidy]]
 * [[validator|HTML:---validator]]
 * [[w3|HTML:---w3]]
 
-Java:
------
+## Java:
 * [[checkstyle|Java:---checkstyle]]
 * [[javac|Java:---javac]]
 
-JavaScript:
------------
+## JavaScript:
 * [[closurecompiler|JavaScript:---closurecompiler]]
 * [[gjslint|JavaScript:---gjslint]]
 * [[jshint|JavaScript:---jshint]]
 * [[jsl|JavaScript:---jsl]]
 * [[jslint|JavaScript:---jslint]]
 
-JSON:
------
+## JSON:
 * [[jsonlint|JSON:---jsonlint]]
 * [[jsonval|JSON:---jsonval]]
 
-LESS:
------
+## LESS:
 * [[lessc|LESS:---lessc]]
 
-LISP:
------
+## LISP:
 * [[clisp|LISP:---clisp]]
 
-Lua:
-----
+## Lua:
 * [[luac|Lua:---luac]]
 
-MATLAB:
--------
+## MATLAB:
 * [[mlint|MATLAB:---mlint]]
 
-NASM:
------
+## NASM:
 * [[nasm|NASM:---nasm]]
 
-Objective-C:
-------------
+## Objective-C:
 * [[gcc|Objective-C:---gcc]]
 * [[ycm|Objective-C:---ycm]]
 
-OCaml:
-------
+## OCaml:
 * [[camlp4o|OCaml:---camlp4o]]
 
-Perl:
------
+## Perl:
 * [[perl|Perl:---perl]]
 * [[perlcritic|Perl:---perlcritic]]
 
-PHP:
-----
+## PHP:
 * [[php|PHP:---php]]
 * [[phpcs|PHP:---phpcs]]
 * [[phpmd|PHP:---phpmd]]
 
-Puppet:
--------
+## Puppet:
 * [[puppetlint|Puppet:---puppetlint]]
 
-Python:
--------
+## Python:
 * [[flake8|Python:---flake8]]
 * [[pyflakes|Python:---pyflakes]]
 * [[pylint|Python:---pylint]]
 * [[python|Python:---python]]
 
-reStructuredText:
------------------
+## reStructuredText:
 * [[rst2pseudoxml|reStructuredText:---rst2pseudoxml]]
 
-Ruby:
------
+## Ruby:
 * [[jruby|Ruby:---jruby]]
 * [[macruby|Ruby:---macruby]]
 * [[mri|Ruby:---mri]]
 
-Rust:
------
+## Rust:
 * [[rustc|Rust:---rustc]]
 
-SASS:
------
+## SASS:
 * [[sass|SASS:---sass]]
 
-Scala:
-------
+## Scala:
 * [[scalac|Scala:---scalac]]
 
-SCSS:
------
+## SCSS:
 * [[sass|SCSS:---sass]]
 
-Sh:
----
+## Sh:
 * [[checkbashisms|Sh:---checkbashisms]]
 * [[sh|Sh:---sh]]
 
-Slim:
------
+## Slim:
 * [[slimrb|Slim:---slimrb]]
 
-Tcl:
-----
+## Tcl:
 * [[nagelfar|Tcl:---nagelfar]]
 
-TeX:
-----
+## TeX:
 * [[chktex|TeX:---chktex]]
 * [[lacheck|TeX:---lacheck]]
 
-Twig:
------
+## Twig:
 * [[twiglint|Twig:---twiglint]]
 
-TypeScript:
------------
+## TypeScript:
 * [[tsc|TypeScript:---tsc]]
 
-Vala:
------
+## Vala:
 * [[valac|Vala:---valac]]
 
-VHDL:
------
+## VHDL:
 * [[ghdl|VHDL:---ghdl]]
 
-xHTML:
-------
+## xHTML:
 * [[tidy|xHTML:---tidy]]
 
-XML:
-----
+## XML:
 * [[xmllint|XML:---xmllint]]
 
-XSLT:
------
+## XSLT:
 * [[xmllint|XSLT:---xmllint]]
 
-YAML:
------
+## YAML:
 * [[jsyaml|YAML:---jsyaml]]
 
-Z80:
-----
+## Z80:
 * [[z80syntaxchecker|Z80:---z80syntaxchecker]]
 
-Zope Page Templates:
---------------------
+## Zope Page Templates:
 * [[zptlint|Zope---Page---Templates:---zptlint]]
 
-Zsh:
-----
+## Zsh:
 * [[zsh|Zsh:---zsh]]
