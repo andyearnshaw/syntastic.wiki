@@ -16,9 +16,16 @@
 * [[gcc|C++:---gcc]]
 * [[ycm|C++:---ycm]]
 
+## C#:
+* [[mcs|C#:---mcs]]
+
+
 ## CoffeeScript:
 * [[coffee|CoffeeScript:---coffee]]
 * [[coffeelint|CoffeeScript:---coffeelint]]
+
+## Coco:
+* [[coco|Coco:---coco]]
 
 ## Coq:
 * [[coqtop|Coq:---coqtop]]
