@@ -6,6 +6,7 @@ Checkers:
 * Added `go vet` for google go (@kisielk)
 * Rework of `w3` (@lcd047)
 * Added `py3kwarn` for Python 3 (@liamcurry)
+* Added `rubocop` checker for ruby (@roktas)
 
 ## 3.0.0
 
