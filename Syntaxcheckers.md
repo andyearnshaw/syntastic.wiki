@@ -9,6 +9,7 @@
 * [[gcc|C:---gcc]]
 * [[make|C:---make]]
 * [[sparse|C:---sparse]]
+* [[splint|C:---splint]]
 * [[ycm|C:---ycm]]
 
 ## C++:
@@ -147,6 +148,7 @@
 * [[jruby|Ruby:---jruby]]
 * [[macruby|Ruby:---macruby]]
 * [[mri|Ruby:---mri]]
+* [[rubocop|Ruby:---rubocop]]
 
 ## Rust:
 * [[rustc|Rust:---rustc]]
