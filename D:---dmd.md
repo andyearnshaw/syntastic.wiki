@@ -56,7 +56,7 @@ specify whether errors of files included via the
 Use the variable `g:syntastic_d_errorformat` to override the default error
 format:
 
-   let g:syntastic_d_errorformat = '%f:%l:%c: %trror: %m'
+    let g:syntastic_d_errorformat = '%f:%l:%c: %trror: %m'
 
 Set your compiler executable with e.g. (defaults to dmd)
 
