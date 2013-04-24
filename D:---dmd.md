@@ -1,26 +1,24 @@
 Maintainer:  Alfredo Di Napoli <alfredo.dinapoli@gmail.com>
 
-in order to also check header files add this to your .vimrc: (this
-usually creates a .gch file in your source directory)
+In order to also check header files add this to your .vimrc:
 
     let g:syntastic_d_check_header = 1
 
-To disable the search of included header files after special libraries
-like gtk and glib add this line to your .vimrc:
+To disable the search of included header files after special
+libraries like gtk and glib add this line to your .vimrc:
 
     let g:syntastic_d_no_include_search = 1
 
-In order to add some custom include directories that should be added to the
-gcc command line you can add those to the global variable
-`g:syntastic_d_include_dirs`. This list can be used like this:
+To disable the include of the default include dirs (such as /usr/include)
+add this line to your .vimrc:
 
-    let g:syntastic_d_include_dirs = [ 'includes', 'headers' ]
+    let g:syntastic_d_no_default_include_dirs = 1
 
 To enable header files being re-checked on every file write add the
 following line to your .vimrc. Otherwise the header files are checked only
 one time on initially loading the file.
 In order to force syntastic to refresh the header includes simply
-unlet `b:syntastic_d_includes`. Then the header files are being re-checked
+unlet `g:syntastic_d_includes`. Then the header files are being re-checked
 on the next file write.
 
     let g:syntastic_d_auto_refresh_includes = 1
@@ -30,6 +28,12 @@ If this variable is set for the current buffer no search for additional
 libraries is done. I.e. set the variable like this:
 
     let b:syntastic_d_cflags = ' -I/usr/include/libsoup-2.4'
+
+In order to add some custom include directories that should be added to the
+dmd command line you can add those to the global variable
+`g:syntastic_d_include_dirs`. This list can be used like this:
+
+    let g:syntastic_d_include_dirs = [ 'includes', 'headers' ]
 
 Moreover it is possible to add additional compiler options to the syntax
 checking execution via the variable `g:syntastic_d_compiler_options`:
@@ -48,3 +52,12 @@ specify whether errors of files included via the
 `g:syntastic_d_include_dirs` setting are removed from the result set:
 
     let g:syntastic_d_remove_include_errors = 1
+
+Use the variable `g:syntastic_d_errorformat` to override the default error
+format:
+
+   let g:syntastic_d_errorformat = '%f:%l:%c: %trror: %m'
+
+Set your compiler executable with e.g. (defaults to dmd)
+
+    let g:syntastic_d_compiler = 'clang++'
