@@ -4,6 +4,6 @@ Install with:
 
     npm install -g PrettyCSS
 
-For more details about PrettyCSS see:
+For more details about __PrettyCSS__ see:
 * [PrettyCSS Demo](http://fidian.github.io/PrettyCSS/)
 * [The project's page at GitHub](https://github.com/fidian/PrettyCSS/)
