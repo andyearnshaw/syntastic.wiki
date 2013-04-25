@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-For details about cpplint see [the project's page](https://code.google.com/p/google-styleguide/).
+For details about __cpplint__ see [the project's page](https://code.google.com/p/google-styleguide/).
 
 Checker options:
 ----------------
