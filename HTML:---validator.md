@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-You can instruct Syntastic to use the [online service](http://validator.nu/), or you can install the checker from [sources](http://about.validator.nu/#src), and tell Syntastic to use the local validator.  See [the project's page](http://about.validator.nu/) for more details.
+You can instruct Syntastic to use the [online service](http://validator.nu/), or you can install the checker from [sources](http://about.validator.nu/#src), and tell Syntastic to use the local validator.  See [the project's page](http://about.validator.nu/) for more details about __validator__.
 
 Checker options:
 ----------------
