@@ -2,7 +2,10 @@
 * Added simple debug messsage system `:let g:syntastic_debug=1` to active
 * Added `:SyntasticInfo` command
 
-Checkers:
+Core changes:
+* Syntastic no longer calls `:quit` (@kovidgoyal)
+
+Syntax checker changes:
 * Added `go vet` for google go (@kisielk)
 * Rework of `w3` (@lcd047)
 * Added `py3kwarn` for Python 3 (@liamcurry)
