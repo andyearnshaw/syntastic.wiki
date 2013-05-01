@@ -1,4 +1,4 @@
 Maintainer:  Recai Oktaş <roktas@bil.omu.edu.tr>
 
 ## Note
-<b>Rubocop</b> returns mostly warnings, so you probably want to set `g:syntastic_quiet_warnings` to 0 in order to get any useful output.
+Most issues returned by <b>rubocop</b> are warnings, so for best results you should set `g:syntastic_quiet_warnings` to 0 in your vimrc.
