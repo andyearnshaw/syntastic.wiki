@@ -11,6 +11,7 @@
 * Added `py3kwarn` for Python 3 (@liamcurry)
 * Added `rubocop` checker for ruby (@roktas)
 * Added `splint` checker for C (@lcd047)
+* Added `llvm` checker (@superjoe30)
 
 ## 3.0.0
 
