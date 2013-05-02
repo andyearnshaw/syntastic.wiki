@@ -14,4 +14,4 @@ If you're using __sparse__ with __gcc__, you probably want to add something like
     let g:syntastic_c_sparse_post_args='-gcc-base-dir ' .
         \ system("gcc -v 2>&1 | sed -n '/^Reading specs/ { s#.* /#/#; s#/[^/]*$##; p; }'")
 
-This allows __sparse__ to read gcc's private include files.
+This allows __sparse__ to read __gcc__'s private include files.
