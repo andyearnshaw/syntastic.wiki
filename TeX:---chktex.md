@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-For details about ChkTeX see [the project's page](http://baruch.ev-en.org/proj/chktex/).
+For details about __ChkTeX__ see [the project's page](http://baruch.ev-en.org/proj/chktex/).
 
 ## Checker options:
 <dl>
