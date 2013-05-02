@@ -6,5 +6,5 @@ __Splint__ is a tool for statically checking C programs for security vulnerabili
 ## Checker options:
 <dl>
 <dt>g:syntastic_splint_config_file (string; default: '.syntastic_splint_config')</dt>
-<dd>file containing project-specific options to be passed to <b>splint</b> (such as <code>#define</code>s or include directories), one option per line</dd>
+<dd>file containing project-specific options to be passed to <b>splint</b> (such as defines or include directories), one option per line</dd>
 </dl>
