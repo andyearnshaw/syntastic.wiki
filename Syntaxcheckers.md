@@ -140,6 +140,7 @@
 
 ## Python:
 * [[flake8|Python:---flake8]]
+* [[pep8|Python:---pep8]]
 * [[pyflakes|Python:---pyflakes]]
 * [[pylint|Python:---pylint]]
 * [[python|Python:---python]]
