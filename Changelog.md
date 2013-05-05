@@ -6,13 +6,13 @@
 * Syntastic no longer calls `:quit` (@kovidgoyal)
 
 ### Syntax checker changes:
-* Added `go vet` for google go (@kisielk)
-* Rework of `w3` (@lcd047)
-* Added `py3kwarn` for Python 3 (@liamcurry)
-* Added `rubocop` checker for ruby (@roktas)
-* Added `splint` checker for C (@lcd047)
-* Added `llvm` checker (@superjoe30)
-* Added `pep8` checker for Python (@lcd047)
+* Added [[govet|Go:---govet]] for google go (@kisielk)
+* Rework of [[w3|HTML:---w3]] (@lcd047)
+* Added [[py3kwarn|Python:---py3kwarn]] for Python 3 (@liamcurry)
+* Added [[rubocop|Ruby:---rubocop]] checker for ruby (@roktas)
+* Added [[splint|C:---splint]] checker for C (@lcd047)
+* Added [[llvm|LLVM:---llvm]]  checker (@superjoe30)
+* Added [[pep8|Python:---pep8]] checker for Python (@lcd047)
 
 ## 3.0.0
 

@@ -141,6 +141,7 @@
 ## Python:
 * [[flake8|Python:---flake8]]
 * [[pep8|Python:---pep8]]
+* [[py3kwarn|Python:---py3kwarn]]
 * [[pyflakes|Python:---pyflakes]]
 * [[pylint|Python:---pylint]]
 * [[python|Python:---python]]
