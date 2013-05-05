@@ -12,6 +12,7 @@
 * Added `rubocop` checker for ruby (@roktas)
 * Added `splint` checker for C (@lcd047)
 * Added `llvm` checker (@superjoe30)
+* Added `pep8` checker for Python (@lcd047)
 
 ## 3.0.0
 
