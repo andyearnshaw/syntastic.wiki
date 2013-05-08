@@ -44,4 +44,4 @@ Need a doc for this.
 
 ## Add a debug flag ##
 
-Users should be able to do something like `:let g:syntastic_debug` and see debugging info about what makeprg and checkers etc syntastic is using. This will be useful for users in situtations like in @508 where they cant tell if their makeprg#build settings are getting used.
+Users should be able to do something like `:let g:syntastic_debug` and see debugging info about what makeprg and checkers etc syntastic is using. This will be useful for users in situtations like in #508 where they cant tell if their makeprg#build settings are getting used.
