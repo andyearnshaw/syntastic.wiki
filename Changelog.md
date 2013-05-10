@@ -4,6 +4,7 @@
 
 ### Core changes:
 * Syntastic no longer calls `:quit` (@kovidgoyal)
+* New option `g:syntastic_check_on_wq` (@lcd047)
 
 ### Syntax checker changes:
 * Added [[govet|Go:---govet]] for google go (@kisielk)
