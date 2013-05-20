@@ -120,7 +120,7 @@
 * [[nasm|NASM:---nasm]]
 
 ## nroff:
-* [[mandoc|nroff:--mandoc]]
+* [[mandoc|nroff:---mandoc]]
 
 ## Objective-C:
 * [[gcc|Objective-C:---gcc]]
