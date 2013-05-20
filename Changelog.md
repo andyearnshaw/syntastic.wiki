@@ -15,6 +15,7 @@
 * Added [[splint|C:---splint]] checker for C (@lcd047)
 * Added [[llvm|LLVM:---llvm]]  checker (@superjoe30)
 * Added [[pep8|Python:---pep8]] checker for Python (@lcd047)
+* Added [[mandoc|nroff:---mandoc]] checker for nroff (@lcd047)
 
 ## 3.0.0
 
