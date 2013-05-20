@@ -132,12 +132,16 @@
 ## Perl:
 * [[perl|Perl:---perl]]
 * [[perlcritic|Perl:---perlcritic]]
+* [[podchecker|Perl:---podchecker]]
 
 ## PHP:
 * [[php|PHP:---php]]
 * [[phpcs|PHP:---phpcs]]
 * [[phpmd|PHP:---phpmd]]
 
+## POD:
+* [[podchecker|POD:---podchecker]]
+ 
 ## Puppet:
 * [[puppetlint|Puppet:---puppetlint]]
 
