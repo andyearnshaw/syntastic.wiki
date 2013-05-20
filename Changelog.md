@@ -1,5 +1,5 @@
 ## Development version
-* Added simple debug messsage system `:let g:syntastic_debug=1` to active
+* Added simple debug messsage system `:let g:syntastic_debug=1` to activate
 * Added `:SyntasticInfo` command
 
 ### Core changes:
