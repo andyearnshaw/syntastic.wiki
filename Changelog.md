@@ -17,6 +17,7 @@
 * Added [[pep8|Python:---pep8]] checker for Python (@lcd047)
 * Added [[mandoc|nroff:---mandoc]] checker for nroff (@lcd047)
 * Added [[podchecker|POD:---podchecker]] checker for POD (@lcd047)
+* Added [[oclint|C:---oclint]] checker for C, C++, and Objective-C (@unc0)
 
 ## 3.0.0
 
