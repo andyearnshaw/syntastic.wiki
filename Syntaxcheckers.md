@@ -8,6 +8,7 @@
 * [[checkpatch|C:---checkpatch]]
 * [[gcc|C:---gcc]]
 * [[make|C:---make]]
+* [[oclint|C:---oclint]]
 * [[sparse|C:---sparse]]
 * [[splint|C:---splint]]
 * [[ycm|C:---ycm]]
@@ -15,6 +16,7 @@
 ## C++:
 * [[cpplint|C++:---cpplint]]
 * [[gcc|C++:---gcc]]
+* [[oclint|C++:---oclint]]
 * [[ycm|C++:---ycm]]
 
 ## C#:
@@ -124,6 +126,7 @@
 
 ## Objective-C:
 * [[gcc|Objective-C:---gcc]]
+* [[oclint|Objective-C++:---oclint]]
 * [[ycm|Objective-C:---ycm]]
 
 ## OCaml:
