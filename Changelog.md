@@ -18,6 +18,7 @@
 * Added [[mandoc|nroff:---mandoc]] checker for nroff (@lcd047)
 * Added [[podchecker|POD:---podchecker]] checker for POD (@lcd047)
 * Added [[oclint|C:---oclint]] checker for C, C++, and Objective-C (@unc0)
+* Added [[atdtool|Text:---atdtool]] spelling, style, and grammar checker (@lcd047)
 
 ## 3.0.0
 

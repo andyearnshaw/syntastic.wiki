@@ -191,6 +191,9 @@
 * [[chktex|TeX:---chktex]]
 * [[lacheck|TeX:---lacheck]]
 
+## Text:
+* [[atdtool|Text:---atdtool]]
+
 ## Twig:
 * [[twiglint|Twig:---twiglint]]
 
