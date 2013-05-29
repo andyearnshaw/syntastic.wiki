@@ -126,7 +126,7 @@
 
 ## Objective-C:
 * [[gcc|Objective-C:---gcc]]
-* [[oclint|Objective-C++:---oclint]]
+* [[oclint|Objective-C:---oclint]]
 * [[ycm|Objective-C:---ycm]]
 
 ## OCaml:
