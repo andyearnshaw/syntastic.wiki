@@ -129,6 +129,11 @@
 * [[oclint|Objective-C:---oclint]]
 * [[ycm|Objective-C:---ycm]]
 
+## Objective-C++:
+* [[gcc|Objective-C++:---gcc]]
+* [[oclint|Objective-C++:---oclint]]
+* [[ycm|Objective-C++:---ycm]]
+
 ## OCaml:
 * [[camlp4o|OCaml:---camlp4o]]
 

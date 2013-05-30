@@ -6,6 +6,7 @@
 * Syntastic no longer calls `:quit` (@kovidgoyal)
 * New option `g:syntastic_check_on_wq` (@lcd047)
 * New option `g:syntastic_ignore_files` (@lcd047)
+* Speed improvements when browsing files with many errors
 
 ### Syntax checker changes:
 * Added [[govet|Go:---govet]] for google go (@kisielk)
@@ -19,6 +20,7 @@
 * Added [[podchecker|POD:---podchecker]] checker for POD (@lcd047)
 * Added [[oclint|C:---oclint]] checker for C, C++, and Objective-C (@unc0)
 * Added [[atdtool|Text:---atdtool]] spelling, style, and grammar checker (@lcd047)
+* Added checkers for Objective-C++
 
 ## 3.0.0
 
