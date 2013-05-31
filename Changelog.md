@@ -38,4 +38,4 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 ### Syntax checker changes:
 
 * Many new and updated checkers.
-* Refactor most checkers to use a new system of makeprg generation. This allows users to override parts of the syntax checker shell command easily. See :help syntastic-config-makeprg.
+* Refactor most checkers to use a new system of makeprg generation. This allows users to override parts of the syntax checker shell command easily. See `:help syntastic-config-makeprg`.
