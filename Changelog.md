@@ -7,6 +7,8 @@
 * New option `g:syntastic_check_on_wq` (@lcd047)
 * New option `g:syntastic_ignore_files` (@lcd047)
 * Speed improvements when browsing files with many errors
+* New option `g:syntastic_filetype_map` (@lcd047)
+* Bug fixes.
 
 ### Syntax checker changes:
 * Added [[govet|Go:---govet]] for google go (@kisielk)
@@ -28,10 +30,10 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 
 ### Core changes:
 * Massively refactor the core code and the interface to the checkers. Checkers are now objects in the core and many can be loaded per filetype simultaneously.
-* Allow checkers to be chained together - see :help syntastic-checker-options.
+* Allow checkers to be chained together - see `:help syntastic-checker-options.`
 * Add a param to `:SyntasticCheck` to allow a specific checker to be called.
-* Don't clobber the location list by default - see :help syntastic_always_populate_loc_list to override this.
-* Allow the error signs to be customised - see :help syntastic_error_symbol.
+* Don't clobber the location list by default - see `:help syntastic_always_populate_loc_list` to override this.
+* Allow the error signs to be customised - see `:help syntastic_error_symbol`.
 
 ### Syntax checker changes:
 
