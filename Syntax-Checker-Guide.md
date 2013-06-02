@@ -122,12 +122,19 @@ Almost every checker calls this function to actually perform the check. The head
     a:options may also contain:
        'defaults' - a dict containing default values for the returned errors
        'subtype' - all errors will be assigned the given subtype
+       'postprocess' - a list of functions to be applied to the error list
 
 The `defaults` option is useful in situations where e.g. the error output doesn't contain a filename or a meaningful message. In this case you could pass in `'defaults': { 'bufnr': bufnr(''), 'text': 'Syntax error' }`. This would cause all items in the returned loclist to have the given `bufnr` and `text` values.
 
 Pass in `'subtype': 'Style'` to cause all location list items to be marked as "Style" errors rather than syntax errors. This is useful for tools like [PHP mess detector](http://phpmd.org/).
 
+Currently, the postprocessing functions that can be specified are:
+
+* `sort` - groups errors by file, then sorts them by line number, then type, and column number
+* `compressWhitespace` - replaces runs of whitespace in error text with single blanks
+* `cygwinRemoveCR` - removes carriage return characters from error text.
+
 ### `syntastic#makeprg#build`
 
 Use this function to build a `makeprg`. This function is preferable to manually building the makeprg string as it allows users to override parts of it as they like.
-See [the comments here](https://github.com/scrooloose/syntastic/blob/master/autoload/syntastic/makeprg.vim) for parameter details.
+See [the comments here](https://github.com/scrooloose/syntastic/blob/master/autoload/syntastic/makeprg.vim#L6-L34) for parameter details.
