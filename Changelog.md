@@ -23,6 +23,7 @@
 * Added [[oclint|C:---oclint]] checker for C, C++, and Objective-C (@unc0)
 * Added [[atdtool|Text:---atdtool]] spelling, style, and grammar checker (@lcd047)
 * Added checkers for Objective-C++
+* Added [[golint|Go:---golint]] checker for Go (@hirochachacha)
 
 ## 3.0.0
 

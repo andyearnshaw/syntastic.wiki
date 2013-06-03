@@ -71,6 +71,7 @@
 ## Go:
 * [[go|Go:---go]]
 * [[gofmt|Go:---gofmt]]
+* [[golint|Go:---golint]]
 * [[govet|Go:---govet]]
 
 ## Haml:
