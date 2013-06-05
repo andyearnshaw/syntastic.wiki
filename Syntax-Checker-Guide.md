@@ -95,7 +95,7 @@ For example, in ruby, this is a common warning:
 
 The above example would return `\V\<SomeVariable\>` which would cause occurrences of `SomeVariable` to be highlighted on the line in question.
 
-The param that gets passed in is an element from a quickfix list. See `:help getqflist()` for the contents. The callback should return a regular expression that matches the current error. At runtime a `\%<N>l` is prepended, where `<N>` is the current line number (see `:help /\%l`).
+The param that gets passed in is an element from a quickfix list; see `:help getqflist()` for the contents. The callback should return a regular expression pattern matching the current error. At runtime a `\%l` is prepended to this pattern (see `:help /\%l`), in order to localise the match to the relevant line.
 
 ### Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
 
