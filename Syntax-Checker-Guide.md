@@ -32,6 +32,7 @@ function! SyntaxCheckers_ruby_mri_GetLocList()
     let makeprg = syntastic#makeprg#build({
                 \ 'exe': "ruby",
                 \ 'args': '-w -T1 -c',
+                \ 'filetype': 'ruby',
                 \ 'subchecker': 'mri' })
 
     "this is a hack to filter out a repeated useless warning in rspec files
