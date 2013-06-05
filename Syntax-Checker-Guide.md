@@ -22,7 +22,7 @@ endfunction
 function! SyntaxCheckers_ruby_mri_GetHighlightRegex(i)
     if match(a:i['text'], 'assigned but unused variable') > -1
         let term = split(a:i['text'], ' - ')[1]
-        return '\V\<'.term.'\>'
+        return '\V\&lt;'.term.'\&gt;'
     endif
 
     return ''
