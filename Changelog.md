@@ -24,6 +24,7 @@
 * Added [[atdtool|Text:---atdtool]] spelling, style, and grammar checker (@lcd047)
 * Added checkers for Objective-C++
 * Added [[golint|Go:---golint]] checker for Go (@hirochachacha)
+* Bug fixes.
 
 ## 3.0.0
 
