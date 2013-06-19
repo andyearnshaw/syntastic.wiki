@@ -154,6 +154,7 @@
 * [[podchecker|POD:---podchecker]]
  
 ## Puppet:
+* [[puppet|Puppet:---puppet]]
 * [[puppetlint|Puppet:---puppetlint]]
 
 ## Python:
