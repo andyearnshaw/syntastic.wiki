@@ -1,14 +1,15 @@
 ## Development version
-* Added simple debug messsage system `:let g:syntastic_debug=1` to activate
+* Added simple debug message system `:let g:syntastic_debug=1` to activate
 * Added `:SyntasticInfo` command
 
 ### Core changes:
+* Refactor notifier mechanisms into notifier classes (@lcd047)
 * Syntastic no longer calls `:quit` (@kovidgoyal)
 * New option `g:syntastic_check_on_wq` (@lcd047)
 * New option `g:syntastic_ignore_files` (@lcd047)
-* Speed improvements when browsing files with many errors
 * New option `g:syntastic_filetype_map` (@lcd047)
-* Bug fixes.
+* Many optimisations and speed improvements (@lcd047)
+* Many bugs fixed.
 
 ### Syntax checker changes:
 * Added [[govet|Go:---govet]] for google go (@kisielk)
@@ -26,11 +27,11 @@
 * Added [[golint|Go:---golint]] checker for Go (@hirochachacha)
 * Added [[cobc|COBOL:---cobc]] checker for COBOL (@lcd047)
 * Split [[puppetlint|Puppet:---puppetlint]] into separate checkers [[puppet|Puppet:---puppet]] and [[puppetlint|Puppet:---puppetlint]] (@lcd047)
-* Bug fixes.
+* Many bugs fixed.
 
 ## 3.0.0
 
-There have been almost 570 commits since version 2.3.0 so the changes are simply too many to list individually. Some hightlights:
+There have been almost 570 commits since version 2.3.0 so the changes are simply too many to list individually. Some highlights:
 
 ### Core changes:
 * Massively refactor the core code and the interface to the checkers. Checkers are now objects in the core and many can be loaded per filetype simultaneously.
