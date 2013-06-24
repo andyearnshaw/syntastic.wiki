@@ -134,7 +134,8 @@ Currently, the postprocessing functions that can be specified are:
 
 * `sort` - groups errors by file, then sorts them by line number, then type, and column number
 * `compressWhitespace` - replaces runs of whitespace in error text with single blanks
-* `cygwinRemoveCR` - removes carriage return characters from error text.
+* `cygwinRemoveCR` - removes carriage return characters from error text
+* `filterForeignErrors` - filters out the errors referencing other files.
 
 ### `syntastic#makeprg#build`
 
