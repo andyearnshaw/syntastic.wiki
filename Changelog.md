@@ -27,7 +27,7 @@
 * Added [[golint|Go:---golint]] checker for Go (@hirochachacha)
 * Added [[cobc|COBOL:---cobc]] checker for COBOL (@lcd047)
 * Split [[puppetlint|Puppet:---puppetlint]] into separate checkers [[puppet|Puppet:---puppet]] and [[puppetlint|Puppet:---puppetlint]] (@lcd047)
-* Made the [[haxe|Haxe:---haxe]] checker aware of [Vaxe](https://github.com/jdonaldson/vaxe) (jdonaldson)
+* Made the [[haxe|Haxe:---haxe]] checker aware of [Vaxe](https://github.com/jdonaldson/vaxe) (@jdonaldson)
 * Many bugs fixed.
 
 ## 3.0.0
