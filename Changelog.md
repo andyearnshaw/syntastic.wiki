@@ -28,7 +28,7 @@
 * Added [[cobc|COBOL:---cobc]] checker for COBOL (@lcd047)
 * Split [[puppetlint|Puppet:---puppetlint]] into separate checkers [[puppet|Puppet:---puppet]] and [[puppetlint|Puppet:---puppetlint]] (@lcd047)
 * Made the [[haxe|Haxe:---haxe]] checker aware of [Vaxe](https://github.com/jdonaldson/vaxe) (@jdonaldson)
-* Improved Maven management for the [[javac|Java:---javac]] checher (@jvenant)
+* Improved maven management for the [[javac|Java:---javac]] checher (@jvenant)
 * Many bugs fixed.
 
 ## 3.0.0
