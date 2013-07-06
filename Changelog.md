@@ -29,6 +29,7 @@
 * Split [[puppetlint|Puppet:---puppetlint]] into separate checkers [[puppet|Puppet:---puppet]] and [[puppetlint|Puppet:---puppetlint]] (@lcd047)
 * Made the [[haxe|Haxe:---haxe]] checker aware of [Vaxe](https://github.com/jdonaldson/vaxe) (@jdonaldson)
 * Improved maven management for the [[javac|Java:---javac]] checher (@jvenant)
+* Improved working with mix projects for [[elixir|Elixir:---elixir]] (@thomas-holmes)
 * Many bugs fixed.
 
 ## 3.0.0
