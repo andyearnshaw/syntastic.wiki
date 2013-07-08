@@ -30,6 +30,7 @@
 * Made the [[haxe|Haxe:---haxe]] checker aware of [Vaxe](https://github.com/jdonaldson/vaxe) (@jdonaldson)
 * Improved maven management for the [[javac|Java:---javac]] checher (@jvenant)
 * Improved working with mix projects for [[elixir|Elixir:---elixir]] (@thomas-holmes)
+* Added [[hss|HSS:---hss]] checker for [HSS](http://ncannasse.fr/projects/hss) (@jdonaldson)
 * Many bugs fixed.
 
 ## 3.0.0

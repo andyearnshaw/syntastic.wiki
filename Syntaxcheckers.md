@@ -86,6 +86,9 @@
 ## Haxe:
 * [[haxe|Haxe:---haxe]]
 
+## HSS:
+* [[hss|HSS:---hss]]
+
 ## HTML:
 * [[tidy|HTML:---tidy]]
 * [[validator|HTML:---validator]]
