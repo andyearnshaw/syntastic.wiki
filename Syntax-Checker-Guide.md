@@ -125,6 +125,7 @@ Almost every checker calls this function to actually perform the check. The head
        'subtype' - all errors will be assigned the given subtype
        'postprocess' - a list of functions to be applied to the error list
        'cwd' - change directory to the given path before running the checker
+       'returns' - a list of valid exit codes for the checker
 
 The `defaults` option is useful in situations where e.g. the error output doesn't contain a filename or a meaningful message. In this case you could pass in `'defaults': { 'bufnr': bufnr(''), 'text': 'Syntax error' }`. This would cause all items in the returned loclist to have the given `bufnr` and `text` values.
 
