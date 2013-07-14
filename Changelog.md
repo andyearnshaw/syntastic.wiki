@@ -31,6 +31,7 @@
 * Improved maven management for the [[javac|Java:---javac]] checher (@jvenant)
 * Improved working with mix projects for [[elixir|Elixir:---elixir]] (@thomas-holmes)
 * Added [[hss|HSS:---hss]] checker for [HSS](http://ncannasse.fr/projects/hss) (@jdonaldson)
+* Added [[pylama|Python:---pylama]] checker for Python (@lcd047)
 * Many bugs fixed.
 
 ## 3.0.0
