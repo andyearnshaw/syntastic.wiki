@@ -165,6 +165,7 @@
 * [[pep8|Python:---pep8]]
 * [[py3kwarn|Python:---py3kwarn]]
 * [[pyflakes|Python:---pyflakes]]
+* [[pylama|Python:---pylama]]
 * [[pylint|Python:---pylint]]
 * [[python|Python:---python]]
 
