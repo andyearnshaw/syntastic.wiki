@@ -185,6 +185,7 @@
 * [[sass|SASS:---sass]]
 
 ## Scala:
+* [[fsc|Scala:---fsc]]
 * [[scalac|Scala:---scalac]]
 
 ## SCSS:
