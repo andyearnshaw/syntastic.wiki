@@ -33,6 +33,7 @@
 * Added [[hss|HSS:---hss]] checker for [HSS](http://ncannasse.fr/projects/hss) (@jdonaldson)
 * Added [[pylama|Python:---pylama]] checker for Python (@lcd047)
 * Added [[fsc|Scala:---fsc]] checker for Scala (@kongo2002)
+* New options `g:syntastic_html_tidy_blocklevel_tags`, `g:syntastic_html_tidy_inline_tags`, and `g:syntastic_html_tidy_empty_tags` for the [[tidy|HTML:---tidy]] checker (@anshul)
 * Many bugs fixed.
 
 ## 3.0.0
