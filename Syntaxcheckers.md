@@ -82,6 +82,7 @@
 ## Haskell:
 * [[ghc-mod|Haskell:---ghc-mod]]
 * [[hdevtools|Haskell:---hdevtools]]
+* [[hlint|Haskell:---hlint]]
 
 ## Haxe:
 * [[haxe|Haxe:---haxe]]

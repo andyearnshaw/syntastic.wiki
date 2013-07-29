@@ -34,6 +34,8 @@
 * Added [[pylama|Python:---pylama]] checker for Python (@lcd047)
 * Added [[fsc|Scala:---fsc]] checker for Scala (@kongo2002)
 * New options `g:syntastic_html_tidy_blocklevel_tags`, `g:syntastic_html_tidy_inline_tags`, and `g:syntastic_html_tidy_empty_tags` for the [[tidy|HTML:---tidy]] checker (@anshul)
+* The __gentoo-metadata__ filetype is now an alias to __xml__; the [[docs|Gentoo---Metadata:---xmllint]] still apply (@lcd047)
+* Split [[ghc-mod|Haskell:---ghc-mod]] into separate checkers [[ghc-mod|Haskell:---ghc-mod]] and [[hlint|Haskell:---hlint]] (@zenzike)
 * Many bugs fixed.
 
 ## 3.0.0
