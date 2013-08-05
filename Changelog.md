@@ -9,6 +9,7 @@
 * New option `g:syntastic_ignore_files` (@lcd047)
 * New option `g:syntastic_filetype_map` (@lcd047)
 * New command `:SyntasticReset` (@lcd047)
+* New option `g:syntastic_aggregate_errors` (@lcd047)
 * Many optimisations and speed improvements (@lcd047)
 * Many bugs fixed.
 
