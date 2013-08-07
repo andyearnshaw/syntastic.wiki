@@ -1,11 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-To disable the include of the default include dirs (such as /usr/include)
-add this line to your .vimrc:
-
-    let g:syntastic_cobol_no_default_include_dirs = 1
-
-Alternatively you can set the buffer local variable `b:syntastic_cobol_cflags`.
+You can set the buffer local variable `b:syntastic_cobol_cflags`.
 If this variable is set for the current buffer no search for additional
 libraries is done. I.e. set the variable like this:
 

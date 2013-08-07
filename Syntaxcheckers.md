@@ -218,6 +218,9 @@
 ## Vala:
 * [[valac|Vala:---valac]]
 
+## Verilog:
+* [[verilator|Verilog:---verilator]]
+
 ## VHDL:
 * [[ghdl|VHDL:---ghdl]]
 
