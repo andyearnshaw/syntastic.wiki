@@ -39,6 +39,7 @@
 * The __gentoo-metadata__ filetype is now an alias to __xml__; the [[docs|Gentoo---Metadata:---xmllint]] still apply (@lcd047)
 * Split [[ghc-mod|Haskell:---ghc-mod]] into separate checkers [[ghc-mod|Haskell:---ghc-mod]] and [[hlint|Haskell:---hlint]] (@zenzike)
 * Added [[verilator|Verilog:---verilator]] checker for Verilog (@Kocha)
+* Added [[asciidoc|AsciiDoc:---asciidoc]] checker for AsciiDoc (@lcd047)
 * Many bugs fixed.
 
 ## 3.0.0

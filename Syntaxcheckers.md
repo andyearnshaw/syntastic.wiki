@@ -4,6 +4,9 @@
 ## AppleScript:
 * [[osacompile|AppleScript:---osacompile]]
 
+## AsciiDoc:
+* [[asciidoc|AsciiDoc:---asciidoc]]
+
 ## C:
 * [[checkpatch|C:---checkpatch]]
 * [[gcc|C:---gcc]]
