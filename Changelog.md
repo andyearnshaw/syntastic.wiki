@@ -40,6 +40,7 @@
 * Split [[ghc-mod|Haskell:---ghc-mod]] into separate checkers [[ghc-mod|Haskell:---ghc-mod]] and [[hlint|Haskell:---hlint]] (@zenzike)
 * Added [[verilator|Verilog:---verilator]] checker for Verilog (@Kocha)
 * Added [[asciidoc|AsciiDoc:---asciidoc]] checker for AsciiDoc (@lcd047)
+* Added [[pep257|Python:---pep257]] checker for Python docstrings (@marc2982)
 * Many bugs fixed.
 
 ## 3.0.0
