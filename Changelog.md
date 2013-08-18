@@ -1,8 +1,11 @@
 ## Development version
-* Added simple debug message system `:let g:syntastic_debug=1` to activate
-* Added `:SyntasticInfo` command
+
+
+## 3.1.0
 
 ### Core changes:
+* Added simple debug message system `:let g:syntastic_debug=1` to activate (@scrooloose)
+* Added `:SyntasticInfo` command (@scrooloose)
 * Refactor notifier mechanisms into notifier classes (@lcd047)
 * Syntastic no longer calls `:quit` (@kovidgoyal)
 * New option `g:syntastic_check_on_wq` (@lcd047)
