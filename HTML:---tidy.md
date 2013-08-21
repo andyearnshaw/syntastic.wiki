@@ -7,11 +7,11 @@ See the [HTML Tidy Library Project page][0] for more information about `tidy` an
 <dt>g:syntastic_html_tidy_ignore_errors (list; default: [])</dt>
 <dd>list of errors to ignore</dd>
 <dt>g:syntastic_html_tidy_blocklevel_tags (list; default: [])</dt>
-<dd>list of additional blocklevel tags, to be added to <code>--new-blocklevel-tags</code></dd>
+<dd>list of additional blocklevel tags, to be added to <code><a href="http://tidy.sourceforge.net/docs/quickref.html#new-blocklevel-tags">--new-blocklevel-tags</a></code></dd>
 <dt>g:syntastic_html_tidy_inline_tags (list; default: [])</dt>
-<dd>list of additional inline tags, to be added to <code>--new-inline-tags</code></dd>
+<dd>list of additional inline tags, to be added to <code><a href="http://tidy.sourceforge.net/docs/quickref.html#new-inline-tags">--new-inline-tags</a></code></dd>
 <dt>g:syntastic_html_tidy_empty_tags (list; default: [])</dt>
-<dd>list of additional empty tags, to be added to <code>--new-empty-tags</code></dd>
+<dd>list of additional empty tags, to be added to <code><a href="http://tidy.sourceforge.net/docs/quickref.html#new-empty-tags">--new-empty-tags</a></code></dd>
 </dl>
 
  [0]: http://tidy.sourceforge.net/
