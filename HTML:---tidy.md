@@ -1,5 +1,7 @@
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
+See the [HTML Tidy Library Project page][0] for more information about `tidy` and installation instructions.
+
 ## Checker options:
 <dl>
 <dt>g:syntastic_html_tidy_ignore_errors (list; default: [])</dt>
@@ -12,3 +14,4 @@ Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 <dd>list of additional empty tags, to be added to <code>--new-empty-tags</code></dd>
 </dl>
 
+ [0]: http://tidy.sourceforge.net/
