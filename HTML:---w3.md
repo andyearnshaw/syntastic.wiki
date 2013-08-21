@@ -1,5 +1,9 @@
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
+To activate the checker, set the following:
+
+    :let g:syntastic_html_checkers=['w3']
+
 ## Checker options:
 <dl>
 <dt>g:syntastic_html_w3_api (string; default: 'http://validator.w3.org/check')</dt>
