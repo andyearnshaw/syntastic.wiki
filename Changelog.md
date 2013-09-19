@@ -1,5 +1,7 @@
 ## Development version
 
+### Syntax checker changes:
+* Added [[swiffer|Dust---swiffer]] checker for Dust.js (@smfoote)
 
 ## 3.1.0
 
