@@ -58,8 +58,8 @@
 ## DocBook:
 * [[xmllint|DocBook:---xmllint]]
 
-## Dust.js:
-* [[swiffer|Dust---swiffer]]
+## Dust:
+* [[swiffer|Dust:---swiffer]]
 
 ## Elixir:
 * [[elixir|Elixir:---elixir]]
