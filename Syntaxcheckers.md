@@ -65,7 +65,7 @@
 * [[elixir|Elixir:---elixir]]
 
 ## Erlang:
-* [[erlang|Erlang:---erlang]]
+* [[escript|Erlang:---escript]]
 
 ## eRuby:
 * [[ruby|eRuby:---ruby]]
