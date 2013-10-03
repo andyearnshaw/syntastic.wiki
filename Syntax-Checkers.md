@@ -85,6 +85,9 @@
 ## Haml:
 * [[haml|Haml:---haml]]
 
+## Handlebars:
+* [[handlebars|Handlebars:---handlebars]]
+
 ## Haskell:
 * [[ghc-mod|Haskell:---ghc-mod]]
 * [[hdevtools|Haskell:---hdevtools]]

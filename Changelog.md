@@ -4,6 +4,7 @@
 * Added [[swiffer|Dust:---swiffer]] checker for Dust.js (@smfoote)
 * Rework of the `gcc` checkers (@lcd047)
 * Rework of [[perl|Perl:---perl]] (@lcd047)
+* Added [[handlebars|Handlebars:---handlebars]] checker for Handlebars (@mutewinter)
 * Various bugs have been fixed.
 
 ## 3.1.0
