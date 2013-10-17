@@ -29,6 +29,9 @@
 * [[coffee|CoffeeScript:---coffee]]
 * [[coffeelint|CoffeeScript:---coffeelint]]
 
+## Chef:
+* [[foodcritic|Chef:---foodcritic]]
+
 ## COBOL:
 * [[cobc|COBOL:---cobc]]
 
