@@ -3,7 +3,7 @@
 ### Syntax checker changes:
 * Added [[swiffer|Dust:---swiffer]] checker for Dust.js (@smfoote)
 * Rework of the `gcc` checkers (@lcd047)
-* Rework of [[perl|Perl:---perl]] (@lcd047)
+* Rework of the [[perl|Perl:---perl]] checker (@lcd047)
 * Added [[handlebars|Handlebars:---handlebars]] checker for Handlebars (@mutewinter)
 * Added [[foodcritic|Chef:---foodcritic]] checker for Chef (@dougireton)
 * Added [[rubylint|Ruby:---rubylint]] checker for Ruby (@YorickPeterse)
