@@ -191,6 +191,7 @@
 * [[macruby|Ruby:---macruby]]
 * [[mri|Ruby:---mri]]
 * [[rubocop|Ruby:---rubocop]]
+* [[rubylint|Ruby:---rubylint]]
 
 ## Rust:
 * [[rustc|Rust:---rustc]]

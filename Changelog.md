@@ -6,6 +6,7 @@
 * Rework of [[perl|Perl:---perl]] (@lcd047)
 * Added [[handlebars|Handlebars:---handlebars]] checker for Handlebars (@mutewinter)
 * Added [[foodcritic|Chef:---foodcritic]] checker for Chef (@dougireton)
+* Added [[rubylint|Ruby:---rubylint]] checker for Ruby (@YorickPeterse)
 * Various bugs have been fixed.
 
 ## 3.1.0
