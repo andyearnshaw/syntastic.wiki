@@ -13,6 +13,7 @@
 * Added [[handlebars|Handlebars:---handlebars]] checker for Handlebars (@mutewinter)
 * Added [[foodcritic|Chef:---foodcritic]] checker for Chef (@dougireton)
 * Added [[rubylint|Ruby:---rubylint]] checker for Ruby (@YorickPeterse)
+* Added [[shellcheck|Sh:---shellcheck]] checker for sh (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.1.0

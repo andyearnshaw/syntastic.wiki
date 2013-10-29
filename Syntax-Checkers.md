@@ -209,6 +209,7 @@
 ## Sh:
 * [[checkbashisms|Sh:---checkbashisms]]
 * [[sh|Sh:---sh]]
+* [[shellcheck|Sh:---shellcheck]]
 
 ## Slim:
 * [[slimrb|Slim:---slimrb]]
