@@ -3,6 +3,7 @@
 ### Core changes:
 * Allow `g:syntastic_filetype_map` to apply to composite filetypes (@lcd047)
 * Re-read `g:syntastic_mode_map` at each attempted check (@lcd047)
+* New config variable `g:syntastic_delayed_redraws` (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
