@@ -205,6 +205,7 @@
 
 ## SCSS:
 * [[sass|SCSS:---sass]]
+* [[scss_lint|SCSS:---scss_lint]]
 
 ## Sh:
 * [[checkbashisms|Sh:---checkbashisms]]

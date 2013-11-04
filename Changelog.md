@@ -4,6 +4,7 @@
 * Allow `g:syntastic_filetype_map` to apply to composite filetypes (@lcd047)
 * Re-read `g:syntastic_mode_map` at each attempted check (@lcd047)
 * New config variable `g:syntastic_delayed_redraws` (@lcd047)
+* New config variable `g:syntastic_id_checkers` (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
@@ -14,6 +15,7 @@
 * Added [[foodcritic|Chef:---foodcritic]] checker for Chef (@dougireton)
 * Added [[rubylint|Ruby:---rubylint]] checker for Ruby (@YorickPeterse)
 * Added [[shellcheck|Sh:---shellcheck]] checker for sh (@lcd047)
+* Added [[scss_lint|SCSS:---scss_lint]] checker for SCSS (@sds)
 * Various bugs have been fixed.
 
 ## 3.1.0
