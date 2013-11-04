@@ -12,7 +12,7 @@ list of errors to ignore
 If you are getting the error <code>&lt;input> proprietary attribute "role"</code>, and you want to ignore all future errors of this specific type, set the following in your vimrc (or ~/.vim/ftplugin/html.vim)
 </p>
 <pre><code>let g:syntastic_html_tidy_ignore_errors = [
-  \ "<input> proprietary attribute \"role\"",
+  \ "&lt;input> proprietary attribute \"role\"",
 \]</pre></code>
 <p>
 If you want to ignore all future errors of pertaining to the role attribute for all element types, then remove the specific element type from your entry.  There errors are not matched exactly, but through inclusiveness.
