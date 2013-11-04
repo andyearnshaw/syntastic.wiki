@@ -5,7 +5,22 @@ See the [HTML Tidy Library Project page][0] for more information about `tidy` an
 ## Checker options:
 <dl>
 <dt>g:syntastic_html_tidy_ignore_errors (list; default: [])</dt>
-<dd>list of errors to ignore</dd>
+<dd>
+list of errors to ignore
+
+If you are getting the error `<input> proprietary attribute "role"`, and you want to ignore all future errors of this specific type, set the following in your vimrc (or ~/.vim/ftplugin/html.vim)
+
+    let g:syntastic_html_tidy_ignore_errors = [
+      \ "<input> proprietary attribute \"role\"",
+    \]
+
+If you want to ignore all future errors of pertaining to the role attribute for all element types, then remove the specific element type from your entry.  There errors are not matched exactly, but through inclusiveness.
+
+    let g:syntastic_html_tidy_ignore_errors = [
+      \ "proprietary attribute \"role\"",
+    \]
+
+</dd>
 <dt>g:syntastic_html_tidy_blocklevel_tags (list; default: [])</dt>
 <dd>list of additional blocklevel tags, to be added to <code><a href="http://tidy.sourceforge.net/docs/quickref.html#new-blocklevel-tags">--new-blocklevel-tags</a></code></dd>
 <dt>g:syntastic_html_tidy_inline_tags (list; default: [])</dt>
