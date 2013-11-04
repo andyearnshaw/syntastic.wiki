@@ -5,7 +5,7 @@ See the [HTML Tidy Library Project page][0] for more information about `tidy` an
 ## Checker options:
 <dl>
 <dt>g:syntastic_html_tidy_ignore_errors (list; default: [])</dt>
-<dd>
+<dd markdown="true">
 list of errors to ignore
 
 If you are getting the error `<input> proprietary attribute "role"`, and you want to ignore all future errors of this specific type, set the following in your vimrc (or ~/.vim/ftplugin/html.vim)
