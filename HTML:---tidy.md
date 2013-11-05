@@ -15,7 +15,6 @@ See the [HTML Tidy Library Project page][0] for more information about `tidy` an
 </dl>
 
 ## Example:
-
 If __tidy__ produces the error `<input> proprietary attribute "role"`
 and you want to ignore all errors of this specific type, add this to
 your vimrc:
