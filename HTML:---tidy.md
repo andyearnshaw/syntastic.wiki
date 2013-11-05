@@ -16,12 +16,13 @@ See the [HTML Tidy Library Project page][0] for more information about `tidy` an
 
 ## Example:
 If __tidy__ produces the error `<input> proprietary attribute "role"`
-and you want to ignore all errors of this specific type, add this to
-your vimrc:
+and you want to ignore all errors of this specific type, add something
+like this to your vimrc:
 ```vim
 let g:syntastic_html_tidy_ignore_errors = [ '<input> proprietary attribute "role"' ]
 ```
-The patterns in `g:syntastic_html_tidy_ignore_errors` are case
-sensitive, and are matches as substrings in the error messages.
+The patterns in `g:syntastic_html_tidy_ignore_errors` are
+case-sensitive, and are matched as substrings (not regular expressions)
+against the error messages.
 
 [0]: http://tidy.sourceforge.net/
