@@ -14,7 +14,9 @@ In order to change __JSHint__'s tabstop you have to change its
 [indent][1] config option.  One way to do that is to put it in a file
 named `.jshintrc`, in a JSON structure.  For example:
 ```json
+{
     "indent": 8
+}
 ```
 See [JSHint documentation][2] for details.
 
