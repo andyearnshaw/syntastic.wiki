@@ -5,25 +5,28 @@ JavaScript files.  See [the project's page][0] for
 details.
 
 ## Note:
-If you're checking files containing tab characters, then __JSHint__'s
+If you're checking files containing tab characters then __JSHint__'s
 idea of tabstop must match Vim's `tabstop`, otherwise syntastic will
 highlight the errors at shifted positions.  By default __JSHint__'s
 tabstop is 4, while Vim's default `tabstop` is 8.
 
 In order to change __JSHint__'s tabstop you have to change its
 [indent][1] config option.  One way to do that is to put it in a file
-named `.jshintrc`, in a JSON structure.  For example:
+named `.jshintrc` in the current dirrectory, the parent directories, or
+your home directory.  The file is supposed to be in JSON format.  For
+example:
 ```json
 {
     "indent": 8
 }
 ```
-See [JSHint documentation][2] for details.
+See [JSHint documentation][2] for more details.
 
 Please note however that setting [indent][1] also triggers the
-indentation checks.  If that is undesirable, your only option is to
-leave __JSHint__'s tabstop alone, and change Vim's `tabstop` to 4.  In
-order to change Vim's `tabstop`, you can add this to your `vimrc`:
+indentation checksi in __JSHint__.  If that is undesirable, your only
+other option is to leave __JSHint__'s tabstop alone, and change Vim's
+`tabstop` to 4.  To change Vim's `tabstop`, you can add this to your
+`vimrc`:
 ```vim
 set tabstop = 4
 ```
