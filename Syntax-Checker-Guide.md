@@ -87,7 +87,7 @@ The function usually follows the same format for all checkers:
 
 Notice how unexpected/strange parts of the errorformat string are documented on their own. This is good practice for maintenance reasons.
 
-### `GetHighlightRegex()` callback
+### `GetHighlightRegex(item)` callback
 
 Syntastic can highlight the erroneous parts of lines, and this callback is used to determine what those parts are.
 
@@ -99,7 +99,7 @@ For example, in ruby, this is a common warning:
 
 The above example would return `\V\<SomeVariable\>` which would cause occurrences of `SomeVariable` to be highlighted on the line in question.
 
-The parameter that gets passed in is an element from a quickfix list; see `:help getqflist()` for the contents. The callback should return a regular expression pattern matching the current error. At runtime a `\%l` is prepended to this pattern (see `:help /\%l`), in order to localise the match to the relevant line.
+The parameter `a:item` that gets passed in is an element from a quickfix list; see `:help getqflist()` for the contents. The callback should return a regular expression pattern matching the current error. At runtime a `\%l` is prepended to this pattern (see `:help /\%l`), in order to localise the match to the relevant line.
 
 Please note that, unlike the above callbacks, `GetHighlightRegex()` is __not__ a dictionary function.
 
