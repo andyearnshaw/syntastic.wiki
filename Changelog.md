@@ -1,6 +1,17 @@
 ## Development version
 
 ### Core changes:
+* Overhaul of the checker infrastructure (@lcd047)
+* Various bugs have been fixed.
+
+### Syntax checker changes:
+* Added [[cppcheck|C++:---cppcheck]] checker for C/C++ (@lcd047)
+* Added [[eslint|JavaScript:---eslint]] checker for JavaScript (@maksimr)
+* Various bugs have been fixed.
+
+## 3.2.0:
+
+### Core changes:
 * Allow `g:syntastic_filetype_map` to apply to composite filetypes (@lcd047)
 * Re-read `g:syntastic_mode_map` at each attempted check (@lcd047)
 * New config variable `g:syntastic_delayed_redraws` (@lcd047)

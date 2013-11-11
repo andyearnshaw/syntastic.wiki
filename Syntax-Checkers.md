@@ -9,6 +9,7 @@
 
 ## C:
 * [[checkpatch|C:---checkpatch]]
+* [[cppcheck|C:---cppcheck]]
 * [[gcc|C:---gcc]]
 * [[make|C:---make]]
 * [[oclint|C:---oclint]]
@@ -17,6 +18,7 @@
 * [[ycm|C:---ycm]]
 
 ## C++:
+* [[cppcheck|C++:---cppcheck]]
 * [[cpplint|C++:---cpplint]]
 * [[gcc|C++:---gcc]]
 * [[oclint|C++:---oclint]]
@@ -113,6 +115,7 @@
 
 ## JavaScript:
 * [[closurecompiler|JavaScript:---closurecompiler]]
+* [[eslint|JavaScript:---eslint]]
 * [[gjslint|JavaScript:---gjslint]] (closure-linter)
 * [[jshint|JavaScript:---jshint]]
 * [[jsl|JavaScript:---jsl]]
