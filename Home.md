@@ -1,4 +1,3 @@
-* [[Roadmap]]
 * [[Changelog]]
-* [[Syntax Checker Guide]]
 * [[Syntax Checkers]]
+* [[Syntax Checker Guide]]
