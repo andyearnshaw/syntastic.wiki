@@ -2,6 +2,7 @@
 
 ### Core changes:
 * Overhaul of the checker infrastructure (@lcd047)
+* More detailed debugging (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
