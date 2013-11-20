@@ -254,6 +254,7 @@
 
 ## YAML:
 * [[jsyaml|YAML:---jsyaml]]
+* [[yamlxs|YAML:---yamlxs]]
 
 ## Z80:
 * [[z80syntaxchecker|Z80:---z80syntaxchecker]]
