@@ -169,6 +169,9 @@
 * [[phpcs|PHP:---phpcs]]
 * [[phpmd|PHP:---phpmd]]
 
+## PO:
+* [[msgfmt|PO:---msgfmt]]
+
 ## POD:
 * [[podchecker|POD:---podchecker]]
  

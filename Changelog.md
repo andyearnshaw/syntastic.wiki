@@ -10,6 +10,7 @@
 * Added [[cppcheck|C++:---cppcheck]] checker for C/C++ (@lcd047)
 * Added [[eslint|JavaScript:---eslint]] checker for JavaScript (@maksimr)
 * Added [[yamlxs|YAML:---yamlxs]] checker for YAML (@colinmkeith)
+* Added [[msgfmt|PO:---msgfmt]] checker for .po files (@syucream)
 * Various bugs have been fixed.
 
 ## 3.2.0:
