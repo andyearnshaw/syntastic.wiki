@@ -11,6 +11,7 @@
 * Added [[eslint|JavaScript:---eslint]] checker for JavaScript (@maksimr)
 * Added [[yamlxs|YAML:---yamlxs]] checker for YAML (@colinmkeith)
 * Added [[msgfmt|PO:---msgfmt]] checker for .po files (@syucream)
+* Added [[limbo|Limbo:---limbo]] checker for Limbo (@powerman)
 * Various bugs have been fixed.
 
 ## 3.2.0:

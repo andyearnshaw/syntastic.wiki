@@ -134,6 +134,9 @@
 ## LLVM:
 * [[llvm|LLVM:---llvm]]
 
+## Limbo
+* [[limbo|Limbo:---limbo]]
+
 ## Lua:
 * [[luac|Lua:---luac]]
 
