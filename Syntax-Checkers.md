@@ -192,6 +192,9 @@
 * [[pylint|Python:---pylint]]
 * [[python|Python:---python]]
 
+## Racket:
+* [[racket|Racket:---racket]]
+
 ## reStructuredText:
 * [[rst2pseudoxml|reStructuredText:---rst2pseudoxml]]
 

@@ -13,6 +13,7 @@
 * Added [[yamlxs|YAML:---yamlxs]] checker for YAML (@colinmkeith)
 * Added [[msgfmt|PO:---msgfmt]] checker for .po files (@syucream)
 * Added [[limbo|Limbo:---limbo]] checker for Limbo (@powerman)
+* Added [[racket|Racket:---racket]] checker for Racket (@2sb18)
 * Various bugs have been fixed.
 
 ## 3.2.0:
