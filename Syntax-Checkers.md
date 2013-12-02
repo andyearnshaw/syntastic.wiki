@@ -128,6 +128,9 @@
 ## LESS:
 * [[lessc|LESS:---lessc]]
 
+## Lex:
+* [[flex|Lex:---flex]]
+
 ## LISP:
 * [[clisp|LISP:---clisp]]
 

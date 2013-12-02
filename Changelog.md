@@ -14,6 +14,7 @@
 * Added [[msgfmt|PO:---msgfmt]] checker for .po files (@syucream)
 * Added [[limbo|Limbo:---limbo]] checker for Limbo (@powerman)
 * Added [[racket|Racket:---racket]] checker for Racket (@2sb18)
+* Added [[flex|Lex:---flex]] checker for Lex (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.2.0:
