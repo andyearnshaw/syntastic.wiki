@@ -1,2 +1,4 @@
 __checkbashisms__ is part of the Linux __devscripts__ package.  It can be
-obtained from the [Debian source archive](http://debian.inode.at/debian/pool/main/d/devscripts/).
+obtained from the [Debian source archive][0].
+
+[0]: http://packages.qa.debian.org/d/devscripts.html
