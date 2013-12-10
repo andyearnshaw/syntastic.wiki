@@ -1,7 +1,9 @@
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
 Install with:
+```sh
+pear install PHP_CodeSniffer
+```
+For more details about __phpcs__ see [the project's page][0].
 
-    pear install PHP_CodeSniffer
-
-For more details about __phpcs__ see [the project's page](http://pear.php.net/package/PHP_CodeSniffer).
+[0]: http://pear.php.net/package/PHP_CodeSniffer

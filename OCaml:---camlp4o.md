@@ -2,15 +2,15 @@ Maintainer:  Török Edwin <edwintorok@gmail.com>
 
 The more reliable way to check for a single .ml file is to use __ocamlc__.
 You can do that setting this in your .vimrc:
-
-    let g:syntastic_ocaml_use_ocamlc = 1
-
+```vim
+let g:syntastic_ocaml_use_ocamlc = 1
+```
 It's possible to use __ocamlc__ in conjuction with Jane Street's __core__. In order
 to do that, you have to specify this in your .vimrc:
-
-    let g:syntastic_ocaml_use_janestreet_core = 1
-    let g:syntastic_ocaml_janestreet_core_dir = <path>
-
+```vim
+let g:syntastic_ocaml_use_janestreet_core = 1
+let g:syntastic_ocaml_janestreet_core_dir = <path>
+```
 Where path is the path to your core installation (usually a collection
 of .cmx and .cmxa files).
 
@@ -19,14 +19,14 @@ __ocamllex__ is used to check .mll files and __menhir__ is used to check .mly fi
 The output is all redirected to `/dev/null`, nothing is written to the disk.
 
 If your source code needs __camlp4r__ then you can define this in your .vimrc:
-
-    let g:syntastic_ocaml_camlp4r = 1
-
+```vim
+let g:syntastic_ocaml_camlp4r = 1
+```
 If you used some syntax extensions, or you want to also typecheck the source
 code, then you can define this:
-
-    let g:syntastic_ocaml_use_ocamlbuild = 1
-
+```vim
+let g:syntastic_ocaml_use_ocamlbuild = 1
+```
 This will run `ocamlbuild <name>.inferred.mli`, so it will write to your \_build
 directory (and possibly rebuild your `myocamlbuild.ml` plugin), only enable this
 if you are ok with that.

@@ -2,5 +2,6 @@ Maintainer:  Kamil Kisiel <kamil@kamilkisiel.net>
 
 This syntax checker does not reformat your source code.
 Use a `BufWritePre autocommand` towards that end:
-
-    autocmd FileType go autocmd BufWritePre <buffer> Fmt
+```vim
+autocmd FileType go autocmd BufWritePre <buffer> Fmt
+```
