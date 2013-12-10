@@ -6,10 +6,10 @@ You can do that setting this in your .vimrc:
 let g:syntastic_ocaml_use_ocamlc = 1
 ```
 It's possible to use __ocamlc__ in conjuction with Jane Street's __core__. In order
-to do that, you have to specify this in your .vimrc:
+to do that, you have to specify something like this in your .vimrc:
 ```vim
 let g:syntastic_ocaml_use_janestreet_core = 1
-let g:syntastic_ocaml_janestreet_core_dir = <path>
+let g:syntastic_ocaml_janestreet_core_dir = '/path/to/core/dir'
 ```
 Where path is the path to your core installation (usually a collection
 of .cmx and .cmxa files).
