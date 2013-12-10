@@ -116,7 +116,7 @@
 ## JavaScript:
 * [[closurecompiler|JavaScript:---closurecompiler]]
 * [[eslint|JavaScript:---eslint]]
-* [[gjslint|JavaScript:---gjslint]] (closure-linter)
+* [[gjslint|JavaScript:---gjslint]] (Closure Linter)
 * [[jshint|JavaScript:---jshint]]
 * [[jsl|JavaScript:---jsl]]
 * [[jslint|JavaScript:---jslint]]
