@@ -1,3 +1,6 @@
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
-Tested with jslint 0.1.4.
+__JSLint__ is a code quality checker for JavaScript.
+See [the program's page][0] for details.
+
+[0]: http://www.jslint.com/

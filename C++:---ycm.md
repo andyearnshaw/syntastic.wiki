@@ -1,4 +1,6 @@
 Maintainer:  Val Markovic <val@markovic.io>
 
-See [the project's page](https://github.com/Valloric/YouCompleteMe) for details.
+__YouCompleteMe__ is a code completion engine for Vim.  See
+[the project's page][0] for details.
 
+[0]: https://github.com/Valloric/YouCompleteMe

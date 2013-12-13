@@ -15,14 +15,14 @@
 * [[oclint|C:---oclint]]
 * [[sparse|C:---sparse]]
 * [[splint|C:---splint]]
-* [[ycm|C:---ycm]]
+* [[ycm|C:---ycm]] (YouCompleteMe)
 
 ## C++:
 * [[cppcheck|C++:---cppcheck]]
 * [[cpplint|C++:---cpplint]]
 * [[gcc|C++:---gcc]]
 * [[oclint|C++:---oclint]]
-* [[ycm|C++:---ycm]]
+* [[ycm|C++:---ycm]] (YouCompleteMe)
 
 ## C#:
 * [[mcs|C#:---mcs]]
@@ -155,12 +155,12 @@
 ## Objective-C:
 * [[gcc|Objective-C:---gcc]]
 * [[oclint|Objective-C:---oclint]]
-* [[ycm|Objective-C:---ycm]]
+* [[ycm|Objective-C:---ycm]] (YouCompleteMe)
 
 ## Objective-C++:
 * [[gcc|Objective-C++:---gcc]]
 * [[oclint|Objective-C++:---oclint]]
-* [[ycm|Objective-C++:---ycm]]
+* [[ycm|Objective-C++:---ycm]] (YouCompleteMe)
 
 ## OCaml:
 * [[camlp4o|OCaml:---camlp4o]]
