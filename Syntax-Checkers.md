@@ -58,7 +58,7 @@
 * [[dmd|D:---dmd]]
 
 ## Dart:
-* [[dart_analyzer|Dart:---dart_analyzer]]
+* [[dartanalyzer|Dart:---dartanalyzer]]
 
 ## DocBook:
 * [[xmllint|DocBook:---xmllint]]
