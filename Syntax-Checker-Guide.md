@@ -165,3 +165,9 @@ The function returns a `makeprg` of the form `<exe> <args> <filename> <post_args
 All arguments are optional, and can be overridden by the user at runtime by setting global variables `g:syntastic_<filetype>_<checker-name>_<option-name>`.
 
 If omitted, `exe` defaults to `self.getExec()` (which is the checker's exe set by `CreateAndRegisterChecker()`), and `filename` is the name of the file being checked, properly escaped.
+
+## Final steps
+
+If your new checker handles a filetype previously unknown to syntastic, you also need to add it to `s:defaultCheckers` in `plugin/syntastic/registry.vim`.
+
+Last but not least, write a short description of the checker for the [[wiki|Syntax-Checkers]], and include it in your pull request. If your checker has non-standard options, make sure to document them too.
