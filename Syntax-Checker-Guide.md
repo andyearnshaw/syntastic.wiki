@@ -168,6 +168,6 @@ If omitted, `exe` defaults to `self.getExec()` (which is the checker's exe set b
 
 ## Final steps
 
-If your new checker handles a filetype previously unknown to syntastic, you also need to add it to `s:defaultCheckers` in `plugin/syntastic/registry.vim`.
+If your new checker handles a filetype previously unknown to syntastic, you should also add it to `s:defaultCheckers` in `plugin/syntastic/registry.vim`. If you don't, syntastic won't suggest the new filetype in command completions.
 
 Last but not least, write a short description of the checker for the [[wiki|Syntax-Checkers]], and include it in your pull request. If your checker has non-standard options, make sure to document them too.
