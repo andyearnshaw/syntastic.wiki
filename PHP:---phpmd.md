@@ -1,4 +1,7 @@
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
-For details about __phpmd__ see [the project's page](http://phpmd.org).
+__PHP Mess Detector__ is a code analyzer for PHP.
+See [the project's page][0] for details.
+
+[0]: http://phpmd.org
 

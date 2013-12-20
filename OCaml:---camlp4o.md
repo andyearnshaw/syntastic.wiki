@@ -1,5 +1,10 @@
 Maintainer:  Török Edwin <edwintorok@gmail.com>
 
+__ocamlc__ is a compiler for Caml.  See [the project's page][0] for
+details.
+
+## Checker options:
+
 The more reliable way to check for a single .ml file is to use __ocamlc__.
 You can do that setting this in your .vimrc:
 ```vim
@@ -37,3 +42,5 @@ to enable this flag and get syntax / type checks through syntastic.
 
 For best results your current directory should be the project root
 (same situation if you want useful output from `:make`).
+
+[0]: http://caml.inria.fr/

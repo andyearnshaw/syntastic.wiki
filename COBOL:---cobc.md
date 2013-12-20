@@ -1,5 +1,9 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
+For details about __cobc__ see [OpenCOBOL][0].
+
+## Checker options:
+
 You can set the buffer local variable `b:syntastic_cobol_cflags`.
 If this variable is set for the current buffer no search for additional
 libraries is done. I.e. set the variable like this:
@@ -39,3 +43,5 @@ Set your compiler executable with e.g. (defaults to cobc)
 ```vim
 let g:syntastic_cobol_compiler = 'cobc'
 ```
+
+[0]: http://www.opencobol.org/

@@ -5,6 +5,7 @@
 * More detailed debugging (@lcd047)
 * New command `:SyntasticSetLoclist` (@lcd047)
 * `:SyntasticCheck` now accepts multiple parameters (@lcd047)
+* `:SyntasticInfo` now takes an optional argument (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:

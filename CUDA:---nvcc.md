@@ -1,5 +1,10 @@
 Author: Hannes Schulz <schulz@ais.uni-bonn.de>
 
+__NVCC__ is a CUDA Compiler from nVidia.  See [the project's page][0]
+for details.
+
+## Checker options:
+
 In order to check header files add this to your .vimrc (this creates an empty
 `.syntastic_dummy.cu` file in your source directory):
 ```vim
@@ -13,3 +18,5 @@ to your .vimrc:
 ```vim
 let g:syntastic_cuda_arch = "sm_20"
 ```
+
+[0]: https://developer.nvidia.com/cuda-llvm-compiler

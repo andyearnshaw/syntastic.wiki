@@ -1,5 +1,7 @@
 Maintainer:  Gregor Uhlenheuer <kongo2002@gmail.com>
 
+## Checker options:
+
 In order to check header files add this to your .vimrc:
 ```vim
 let g:syntastic_c_check_header = 1

@@ -1,5 +1,7 @@
 Maintainer:  Karl Yngve Lervåg <karl.yngve@lervag.net>
 
+## Checker options:
+
 You can set the buffer local variable `b:syntastic_fortran_cflags`.
 If this variable is set for the current buffer no search for additional
 libraries is done. I.e. set the variable like this:

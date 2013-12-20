@@ -1,6 +1,9 @@
 Maintainer:  Ory Band <oryband@gmail.com>
 
-Install with:
+__CSSLint__ is a lint tool for Cascading Stylesheets.  See [the
+project's page][0] for details.
+
+Install it with:
 ```sh
 npm install -g csslint
 ```
@@ -12,3 +15,5 @@ warnings:
 ```vim
 let g:syntastic_csslint_options = "--warnings=none"
 ```
+
+[0]: http://csslint.net/

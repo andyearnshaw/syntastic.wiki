@@ -1,5 +1,7 @@
 Maintainer:  Gregor Uhlenheuer <kongo2002@gmail.com>
 
+## Checker options:
+
 In order to check header files add this to your .vimrc:
 (this usually creates a .gch file in your source directory)
 ```vim

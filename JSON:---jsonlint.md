@@ -1,9 +1,11 @@
 Maintainer:  Miller Medeiros <contact@millermedeiros.com>
 
-Install with:
+__JSONLint__ is a validator for JSON.  See [the project's page][0] for
+details.
+
+Install it with:
 ```sh
 npm install -g jsonlint
 ```
-See [the project's page][0] for more details about __jsonlint__.
 
 [0]: http://jsonlint.com/

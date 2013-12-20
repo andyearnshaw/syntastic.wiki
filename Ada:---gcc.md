@@ -1,5 +1,7 @@
 Maintainer:  Alfredo Di Napoli <alfredo.dinapoli@gmail.com>
 
+## Checker options:
+
 In order to check header files add this to your .vimrc:
 ```vim
 let g:syntastic_ada_check_header = 1

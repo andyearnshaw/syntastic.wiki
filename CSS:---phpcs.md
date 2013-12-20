@@ -1,8 +1,11 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-Install with:
+__PHP_CodeSniffer__ is a style checker for PHP and CSS.
+See [the project's page at GitHub][0] for details.
 
-    pear install PHP_CodeSniffer
+Install it with:
+```sh
+pear install PHP_CodeSniffer
+```
 
-For more details about __phpcs__ see [the project's page](http://pear.php.net/package/PHP_CodeSniffer).
-
+[0]: https://github.com/squizlabs/PHP_CodeSniffer/
